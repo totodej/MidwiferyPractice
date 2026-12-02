@@ -1,0 +1,130 @@
+.site-footer {
+    background-color: var(--terracotta-fonce);
+    color: white;
+    padding: 65px 10% 0;
+
+    .footer-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding-bottom: 50px;
+
+        display: grid;
+        grid-template-columns: 1.4fr 1fr 1.2fr;
+        gap: 70px;
+    }
+
+    h2 {
+        font-size: 28px;
+        font-weight: 600;
+        margin-bottom: 5px;
+    }
+
+    h3 {
+        font-size: 17px;
+        margin-bottom: 25px;
+        color: var(--terracotta-tres-clair);
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.8;
+        color: rgba(255, 255, 255, 0.85);
+    }
+
+    a {
+        color: rgba(255, 255, 255, 0.85);
+        font-size: 14px;
+        text-decoration: none;
+        transition: color 0.2s ease;
+
+        &:hover {
+            color: var(--terracotta-tres-clair);
+        }
+    }
+
+    .brand-subtitle {
+        display: block;
+        font-size: 13px;
+        letter-spacing: 3px;
+        margin-bottom: 25px;
+        color: var(--terracotta-tres-clair);
+    }
+
+    .footer-navigation {
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 13px;
+        }
+    }
+
+    .appointment-button {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 22px;
+
+        background-color: var(--terracotta-tres-clair);
+        color: var(--terracotta-fonce);
+
+        font-weight: 600;
+        border-radius: 25px;
+        transition: background-color 0.2s ease;
+
+        &:hover {
+            background-color: white;
+        }
+    }
+
+    .footer-bottom {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 22px 0;
+
+        border-top: 1px solid rgba(255, 255, 255, 0.25);
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+
+        p {
+            font-size: 12px;
+        }
+    }
+
+    .footer-legal {
+        display: flex;
+        gap: 25px;
+
+        a {
+            font-size: 12px;
+        }
+    }
+}
+
+/* Version mobile */
+@media (max-width: 768px) {
+    .site-footer {
+        padding: 45px 25px 0;
+
+        .footer-container {
+            grid-template-columns: 1fr;
+            gap: 35px;
+            padding-bottom: 35px;
+        }
+
+        .footer-bottom {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .footer-legal {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+    }
+}

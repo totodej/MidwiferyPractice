@@ -1,0 +1,177 @@
+<app-header></app-header>
+<section id="accueil">
+    <div class="hero-container">
+        <div class="hero-content">
+            <span class="hero-subtitle">
+                CABINET DE SAGES-FEMMES À PORNIC
+            </span>
+            <h1>
+                Vous accompagner<br>
+                à chaque étape<br>
+                de votre vie de femme.
+            </h1>
+            <p>
+                Bienvenue au sein de notre cabinet de sages-femmes.
+                Nous vous accompagnons avec écoute et bienveillance
+                pendant votre grossesse, après votre accouchement
+                et tout au long de votre vie de femme.
+            </p>
+            <div class="hero-actions">
+                <a href="#team" class="primary-button">
+                    Découvrir notre équipe
+                </a>
+                <a href="#activities" class="secondary-button">
+                    Nos activités
+                </a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img
+                src="/images/enfant.png"
+                alt="Cabinet de sages-femmes à Pornic">
+        </div>
+    </div>
+</section>
+
+<section id="activities">
+    <div class="activities-content">
+        <h2>Nos activités</h2>
+        <p class="section-description">
+            Nous vous accompagnons avec bienveillance à chaque étape
+            de votre maternité et de votre vie de femme.
+        </p>
+        <div class="activities-container">
+            <article class="activity-card">
+                <div class="activity-icon">
+                    <span>01</span>
+                </div>
+                <h3>Suivi prénatal</h3>
+                <p>
+                    Un accompagnement personnalisé tout au long
+                    de votre grossesse, pour répondre à vos questions
+                    et vous préparer sereinement à l'arrivée de bébé.
+                </p>
+            </article>
+            <article class="activity-card">
+                <div class="activity-icon">
+                    <span>02</span>
+                </div>
+                <h3>Accompagnement à la naissance</h3>
+                <p>
+                    Un accompagnement et une préparation à la naissance
+                    pour vous aider à vivre cette étape en toute confiance.
+                </p>
+            </article>
+            <article class="activity-card">
+                <div class="activity-icon">
+                    <span>03</span>
+                </div>
+                <h3>Suivi post-partum</h3>
+                <p>
+                    Un accompagnement après la naissance pour prendre
+                    soin de vous et vous soutenir dans vos premiers
+                    moments avec votre bébé.
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="team">
+    <h2>Notre équipe</h2>
+    <p class="section-description">
+        Une équipe à votre écoute pour vous accompagner à chaque étape de votre vie.
+    </p>
+
+    <div class="team-members">
+
+        <!-- @for (personne of equipe(); track personne.id) {
+            <article class="team-member">
+
+                <img [src]="personne.photo" [alt]="'Portrait de ' + personne.nom">
+
+                <h3>{{ personne.nom }}</h3>
+
+                <p>{{ personne.profession }}</p>
+
+                <a href="['/equipe', personne.slug]">
+                    Découvrir le profil
+                </a>
+
+            </article>
+        } -->
+
+        <div class="team-member">
+            <img src="/images/user.webp" alt="Camille Isar">
+            <h3>Camille Isar</h3>
+            <p>Sage-femme</p>
+            <a href="/equipe/camille-isar">
+                Découvrir le profil
+            </a>
+        </div>
+        <div class="team-member">
+            <img src="/images/user.webp" alt="Clémentine Barnier">
+            <h3>Clémentine Barnier</h3>
+            <p>Sage-femme</p>
+            <a href="/equipe/clementine-barnier">
+                Découvrir le profil
+            </a>
+        </div>
+        <div class="team-member">
+            <img src="/images/user.webp" alt="Emeline Martinache">
+            <h3>Emeline Martinache</h3>
+            <p>Sage-femme</p>
+            <a href="/equipe/emeline-martinache">
+                Découvrir le profil
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="informations">
+    <div class="information-content">
+        <div class="section-heading">
+            <span class="section-subtitle">NOUS TROUVER</span>
+            <h2>Accès au cabinet</h2>
+            <p class="section-description">
+                Retrouvez toutes les informations pour nous rendre visite.
+            </p>
+        </div>
+        <div class="info-container">
+            <!-- Informations du cabinet -->
+            <article class="address-card">
+                <div class="address-icon">
+                    <img src="/images/localisation.webp" alt="">
+                </div>
+                <div class="address-details">
+                    <span class="address-label">NOTRE ADRESSE</span>
+                    <h3>Cabinet de sages-femmes</h3>
+                    <address>
+                        3 chemin des Filées<br>
+                        44210 Pornic
+                    </address>
+                </div>
+                <a
+                    href="https://www.google.com/maps/dir/?api=1&destination=3+chemin+des+Filees,+44210+Pornic"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="map-link">
+                    Obtenir l'itinéraire
+                    <span aria-hidden="true">→</span>
+                </a>
+            </article>
+            <!-- Google Maps -->
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps?q=3+chemin+des+Filees,+44210+Pornic&output=embed"
+                    title="Localisation du cabinet de sages-femmes à Pornic"
+                    loading="lazy"
+                    allowfullscreen
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<app-footer></app-footer>

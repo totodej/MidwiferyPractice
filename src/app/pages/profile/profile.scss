@@ -1,0 +1,450 @@
+
+:host {
+    display: block;
+    color: #704538;
+}
+
+.profile-page {
+    --profile-text: #704538;
+    background-color: #fff;
+}
+
+// EN-TÊTE DU PROFIL
+.profile-hero {
+    padding: 80px 10%;
+    background-color: var(--terracotta-tres-clair);
+
+    .profile-hero-container {
+        max-width: 1150px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 350px 1fr;
+        align-items: center;
+        gap: 70px;
+    }
+
+    .profile-photo {
+        height: 350px;
+        overflow: hidden;
+        border-radius: 180px 180px 180px 180px;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    .profile-label,
+    .section-label {
+        color: var(--terracotta-fonce);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 2.5px;
+    }
+
+    h1 {
+        margin: 15px 0 8px;
+        color: var(--terracotta-fonce);
+        font-size: clamp(34px, 4vw, 48px);
+    }
+
+    .profile-profession {
+        margin-bottom: 25px;
+        color: var(--terracotta);
+        font-size: 19px;
+        font-weight: 600;
+    }
+
+    .profile-description {
+        max-width: 600px;
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    .profile-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 30px;
+    }
+
+    .primary-button,
+    .secondary-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 13px 23px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 600;
+        transition: 0.2s ease;
+    }
+
+    .primary-button {
+        background-color: var(--terracotta-fonce);
+        color: white;
+
+        &:hover {
+            background-color: var(--terracotta);
+            transform: translateY(-2px);
+        }
+    }
+
+    .secondary-button {
+        border: 1px solid var(--terracotta-fonce);
+        color: var(--terracotta-fonce);
+
+        &:hover {
+            background-color: white;
+        }
+    }
+}
+
+// SECTIONS COMMUNES
+.profile-section {
+    padding: 75px 10%;
+
+    .section-heading {
+        margin-bottom: 35px;
+
+        h2 {
+            margin-top: 12px;
+            color: var(--terracotta-fonce);
+            font-size: clamp(27px, 3vw, 34px);
+        }
+    }
+
+    h3 {
+        margin: 30px 0 20px;
+        color: var(--terracotta-fonce);
+        font-size: 20px;
+    }
+}
+
+// PRÉSENTATION
+.presentation-section {
+    max-width: 1150px;
+    margin: 0 auto;
+
+    .presentation-text {
+        max-width: 850px;
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    .specialities-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .speciality-tag {
+        padding: 10px 17px;
+        border-radius: 25px;
+        background-color: var(--terracotta-tres-clair);
+        color: var(--terracotta-fonce);
+        font-size: 13px;
+        font-weight: 500;
+    }
+}
+
+// TARIFS
+.tariffs-section {
+    background-color: #fff8f5;
+
+    .tariffs-container {
+        max-width: 950px;
+        margin: 0 auto;
+        overflow-x: auto;
+        background-color: white;
+        border-radius: 14px;
+        box-shadow: 0 5px 20px rgba(80, 45, 35, 0.06);
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+
+        th,
+        td {
+            padding: 17px 22px;
+            border-bottom: 1px solid #f0e5e0;
+        }
+
+        th {
+            background-color: var(--terracotta-clair);
+            color: var(--terracotta-fonce);
+            font-size: 14px;
+        }
+
+        td {
+            font-size: 14px;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .price {
+            color: var(--terracotta-fonce);
+            font-weight: 700;
+            white-space: nowrap;
+        }
+    }
+
+    .reimbursement {
+        max-width: 950px;
+        margin: 20px auto 0;
+        line-height: 1.7;
+    }
+}
+
+// INFORMATIONS PRATIQUES
+.practical-section {
+    background-color: #fff;
+
+    .practical-grid {
+        max-width: 1150px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .information-card {
+        padding: 30px;
+        background-color: #fff8f5;
+        border: 1px solid #f1dfd7;
+        border-radius: 16px;
+
+        h3 {
+            margin: 0;
+            font-size: 19px;
+        }
+    }
+
+    .card-heading {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 25px;
+        color: var(--terracotta-fonce);
+    }
+
+    .card-icon {
+        width: 42px;
+        height: 42px;
+        display: grid;
+        place-items: center;
+        background-color: var(--terracotta-tres-clair);
+        border-radius: 12px;
+        font-size: 23px;
+    }
+
+    .schedule-list {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .schedule-item {
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid #eadbd4;
+        font-size: 14px;
+
+        strong {
+            color: var(--terracotta-fonce);
+            text-align: right;
+        }
+    }
+
+    .payment-list {
+        padding-left: 20px;
+        line-height: 2.2;
+    }
+
+    .contact-card {
+        p {
+            margin-bottom: 12px;
+            line-height: 1.7;
+        }
+
+        a {
+            color: var(--terracotta-fonce);
+            text-decoration: none;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+// FORMATIONS ET EXPÉRIENCE
+.background-section {
+    background-color: var(--terracotta-tres-clair);
+}
+
+.timeline {
+    max-width: 950px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 25px;
+    align-items: start;
+
+    .timeline-year {
+        padding: 9px 12px;
+        background-color: var(--terracotta-fonce);
+        color: white;
+        border-radius: 20px;
+        text-align: center;
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    .timeline-content {
+        padding: 5px 0 20px 20px;
+        border-left: 2px solid var(--terracotta-clair);
+
+        p {
+            line-height: 1.8;
+        }
+    }
+}
+
+// INFORMATIONS LÉGALES
+.legal-section {
+    padding: 35px 10%;
+    background-color: var(--terracotta-fonce);
+    color: white;
+
+    .legal-container {
+        max-width: 1150px;
+        margin: 0 auto;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        font-size: 18px;
+    }
+
+    .legal-details {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px 40px;
+
+        p {
+            font-size: 13px;
+            line-height: 1.7;
+        }
+    }
+}
+
+// PROFIL INTROUVABLE
+.profile-not-found {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    padding: 30px;
+
+    h1 {
+        color: var(--terracotta-fonce);
+    }
+
+    a {
+        color: var(--terracotta-fonce);
+    }
+}
+
+// RESPONSIVE
+@media (max-width: 900px) {
+    .profile-hero {
+        .profile-hero-container {
+            grid-template-columns: 260px 1fr;
+            gap: 35px;
+        }
+
+        .profile-photo {
+            height: 350px;
+        }
+    }
+
+    .profile-section {
+        padding: 60px 6%;
+    }
+}
+
+@media (max-width: 650px) {
+    .profile-hero {
+        padding: 55px 22px;
+
+        .profile-hero-container {
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        .profile-photo {
+            width: 220px;
+            height: 260px;
+            margin: 0 auto;
+        }
+
+        .profile-intro {
+            text-align: center;
+        }
+
+        .profile-actions {
+            justify-content: center;
+        }
+    }
+
+    .profile-section {
+        padding: 50px 22px;
+    }
+
+    .practical-section {
+        .practical-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+
+        .timeline-year {
+            justify-self: start;
+        }
+
+        .timeline-content {
+            margin-left: 5px;
+        }
+    }
+
+    .tariffs-section {
+        table {
+            th,
+            td {
+                padding: 14px;
+                font-size: 13px;
+            }
+        }
+    }
+}

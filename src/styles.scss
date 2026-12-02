@@ -1,1 +1,26 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+    --terracotta-tres-clair: #EBC8B9;
+    --terracotta-clair: #D9A18E;
+    --terracotta: #C47F68;
+    --terracotta-fonce: #A85F4B;
+
+    --beige-clair: #eee1d8;
+    --beige: #DBB7AB;
+    --beige-saumon: #e7ccb7;
+    --header-height: 90px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section[id] {
+    scroll-margin-top: calc(var(--header-height) + 20px);
+}

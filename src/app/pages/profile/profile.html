@@ -1,0 +1,346 @@
+
+@if (profil(); as personne) {
+
+    <main class="profile-page">
+
+        <!-- En-tête du profil -->
+        <section class="profile-hero">
+
+            <div class="profile-hero-container">
+
+                <div class="profile-photo">
+                    <img
+                        [src]="personne.photo"
+                        [alt]="'Portrait de ' + personne.nom">
+                </div>
+
+                <div class="profile-intro">
+
+                    <span class="profile-label">
+                        NOTRE ÉQUIPE
+                    </span>
+
+                    <h1>{{ personne.nom }}</h1>
+
+                    <p class="profile-profession">
+                        {{ personne.profession }}
+                    </p>
+
+                    <p class="profile-description">
+                        {{ personne.informations.presentation.description }}
+                    </p>
+
+                    <div class="profile-actions">
+
+                        @if (personne.informations.coordonnees.doctolib) {
+                            <a
+                                [href]="personne.informations.coordonnees.doctolib"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="primary-button">
+                                Prendre rendez-vous
+                            </a>
+                        }
+
+                        <a
+                            href="#team"
+                            fragment="team"
+                            class="secondary-button">
+                            Retour à l'équipe
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Présentation et spécialités -->
+        <section class="profile-section presentation-section">
+
+            <div class="section-heading">
+                <span class="section-label">SON ACCOMPAGNEMENT</span>
+                <h2>Présentation</h2>
+            </div>
+
+            <p class="presentation-text">
+                {{ personne.informations.presentation.description }}
+            </p>
+
+            @if (personne.informations.presentation.specialites.length > 0) {
+
+                <h3>Domaines de compétences</h3>
+
+                <div class="specialities-list">
+                    @for (
+                        specialite of personne.informations.presentation.specialites;
+                        track specialite
+                    ) {
+                        <span class="speciality-tag">
+                            {{ specialite }}
+                        </span>
+                    }
+                </div>
+            }
+
+        </section>
+
+
+        <!-- Tarifs -->
+        @if (personne.informations.tarifsEtRemboursement.tarifs.length > 0) {
+
+            <section class="profile-section tariffs-section">
+
+                <div class="section-heading">
+                    <span class="section-label">INFORMATIONS PRATIQUES</span>
+                    <h2>Tarifs et remboursement</h2>
+                </div>
+
+                <div class="tariffs-container">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Prestation</th>
+                                <th>Tarif</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            @for (
+                                tarif of personne.informations.tarifsEtRemboursement.tarifs;
+                                track tarif.type
+                            ) {
+                                <tr>
+                                    <td>{{ tarif.type }}</td>
+                                    <td class="price">{{ tarif.prix }}</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+
+                </div>
+
+                @if (personne.informations.tarifsEtRemboursement.remboursement) {
+                    <p class="reimbursement">
+                        {{ personne.informations.tarifsEtRemboursement.remboursement }}
+                    </p>
+                }
+
+            </section>
+        }
+
+
+        <!-- Horaires et moyens de paiement -->
+        <section class="profile-section practical-section">
+
+            <div class="section-heading">
+                <span class="section-label">VOTRE VENUE AU CABINET</span>
+                <h2>Informations pratiques</h2>
+            </div>
+
+            <div class="practical-grid">
+
+                @if (personne.informations.horaires.disponibilites.length > 0) {
+
+                    <article class="information-card">
+
+                        <div class="card-heading">
+                            <span class="card-icon">◷</span>
+                            <h3>Horaires</h3>
+                        </div>
+
+                        <div class="schedule-list">
+                            @for (
+                                horaire of personne.informations.horaires.disponibilites;
+                                track horaire.jour
+                            ) {
+                                <div class="schedule-item">
+                                    <span>{{ horaire.jour }}</span>
+                                    <strong>{{ horaire.plageHoraire }}</strong>
+                                </div>
+                            }
+                        </div>
+
+                    </article>
+                }
+
+                @if (personne.informations.moyensDePaiement.moyens.length > 0) {
+
+                    <article class="information-card">
+
+                        <div class="card-heading">
+                            <span class="card-icon">€</span>
+                            <h3>Moyens de paiement</h3>
+                        </div>
+
+                        <ul class="payment-list">
+                            @for (
+                                moyen of personne.informations.moyensDePaiement.moyens;
+                                track moyen
+                            ) {
+                                <li>{{ moyen }}</li>
+                            }
+                        </ul>
+
+                    </article>
+                }
+
+                @if (
+                    personne.informations.coordonnees.telephone ||
+                    personne.informations.coordonnees.email ||
+                    personne.informations.coordonnees.adresse
+                ) {
+
+                    <article class="information-card contact-card">
+
+                        <div class="card-heading">
+                            <span class="card-icon">⌖</span>
+                            <h3>Coordonnées</h3>
+                        </div>
+
+                        @if (personne.informations.coordonnees.adresse) {
+                            <p>{{ personne.informations.coordonnees.adresse }}</p>
+                        }
+
+                        @if (personne.informations.coordonnees.telephone) {
+                            <p>
+                                <a [href]="'tel:' + personne.informations.coordonnees.telephone">
+                                    {{ personne.informations.coordonnees.telephone }}
+                                </a>
+                            </p>
+                        }
+
+                        @if (personne.informations.coordonnees.email) {
+                            <p>
+                                <a [href]="'mailto:' + personne.informations.coordonnees.email">
+                                    {{ personne.informations.coordonnees.email }}
+                                </a>
+                            </p>
+                        }
+
+                    </article>
+                }
+
+            </div>
+        </section>
+
+
+        <!-- Formations -->
+        @if (personne.informations.formations.diplomes.length > 0) {
+
+            <section class="profile-section background-section">
+
+                <div class="section-heading">
+                    <span class="section-label">PARCOURS ACADÉMIQUE</span>
+                    <h2>Formations et diplômes</h2>
+                </div>
+
+                <div class="timeline">
+
+                    @for (
+                        diplome of personne.informations.formations.diplomes;
+                        track diplome.annee + diplome.description
+                    ) {
+                        <article class="timeline-item">
+
+                            <span class="timeline-year">
+                                {{ diplome.annee }}
+                            </span>
+
+                            <div class="timeline-content">
+                                <p>{{ diplome.description }}</p>
+                            </div>
+
+                        </article>
+                    }
+
+                </div>
+
+            </section>
+        }
+
+
+        <!-- Expérience -->
+        @if (personne.informations.experience.parcours.length > 0) {
+
+            <section class="profile-section">
+
+                <div class="section-heading">
+                    <span class="section-label">PARCOURS PROFESSIONNEL</span>
+                    <h2>Expérience professionnelle</h2>
+                </div>
+
+                <div class="timeline">
+
+                    @for (
+                        experience of personne.informations.experience.parcours;
+                        track experience.annee + experience.description
+                    ) {
+                        <article class="timeline-item">
+
+                            <span class="timeline-year">
+                                {{ experience.annee }}
+                            </span>
+
+                            <div class="timeline-content">
+                                <p>{{ experience.description }}</p>
+                            </div>
+
+                        </article>
+                    }
+
+                </div>
+
+            </section>
+        }
+
+
+        <!-- Informations légales -->
+        @if (
+            personne.informations.informationsLegales.numeroRPPS ||
+            personne.informations.informationsLegales.statut
+        ) {
+
+            <section class="legal-section">
+
+                <div class="legal-container">
+
+                    <h2>Informations professionnelles</h2>
+
+                    <div class="legal-details">
+
+                        @if (personne.informations.informationsLegales.statut) {
+                            <p>
+                                <strong>Profession :</strong>
+                                {{ personne.informations.informationsLegales.statut }}
+                            </p>
+                        }
+
+                        @if (personne.informations.informationsLegales.numeroRPPS) {
+                            <p>
+                                <strong>Numéro RPPS :</strong>
+                                {{ personne.informations.informationsLegales.numeroRPPS }}
+                            </p>
+                        }
+
+                    </div>
+
+                </div>
+
+            </section>
+        }
+
+    </main>
+
+} @else {
+
+    <div class="profile-not-found">
+        <h1>Profil introuvable</h1>
+        <p>La page demandée n'existe pas ou n'est pas disponible.</p>
+        <a href="/" fragment="team">Retour à l'équipe</a>
+    </div>
+
+}
+

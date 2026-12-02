@@ -1,0 +1,379 @@
+{
+  "equipe": [
+    {
+      "id": 1,
+      "slug": "camille-isar",
+      "nom": "Camille Isar",
+      "profession": "Sage-femme échographiste",
+      "photo": "/images/camille-isar.webp",
+      "informations": {
+        "presentation": {
+          "titre": "Présentation",
+          "description": "Camille Isar, sage-femme échographiste, vous accueille au sein d'un cabinet de sages-femmes à Pornic pour le suivi échographique de vos grossesses.",
+          "specialites": [
+            "Accompagnement interruption volontaire de grossesse (IVG)",
+            "Diagnostic prénatal",
+            "Interruption volontaire de grossesse (IVG) médicamenteuse",
+            "Maternité",
+            "Sage-femme",
+            "Suivi de grossesse",
+            "Échographie de datation",
+            "Échographie gynécologique et obstétricale",
+            "Échographie obstétricale"
+          ]
+        },
+        "tarifsEtRemboursement": {
+          "titre": "Tarifs et remboursement",
+          "description": "",
+          "tarifs": [
+            {
+                "type": "Consultation",
+                "prix": "26,5€"
+            },
+            {
+                "type": "Echographie précoce de datation",
+                "prix": "35,65€"
+            },
+            {
+                "type": "Echographie 1er trimestre",
+                "prix": "61,47€"
+            },
+            {
+                "type": "Echographie 2 ème et 3 ème trimestre",
+                "prix": "100,2€"
+            },
+            {
+                "type": "Echographie du col",
+                "prix": "33,44€"
+            },
+            {
+                "type": "Echographie de croissance",
+                "prix": "46,15€"
+            },
+            {
+                "type": "Echographie gynécologique",
+                "prix": "52,45€"
+            }
+          ],
+          "remboursement": ""
+        },
+        "moyensDePaiement": {
+          "titre": "Moyens de paiement",
+          "moyens": ["Chèques", "Espèces", "Carte bancaires"]
+        },
+        "horaires": {
+          "titre": "Horaires",
+          "disponibilites": [
+            {
+                "jour": "Lundi",
+                "plageHoraire": "9h00 - 18h30"
+            },
+            {
+                "jour": "Mardi",
+                "plageHoraire": "9h00 - 18h30"
+            },
+            {
+                "jour": "Jeudi",
+                "plageHoraire": "9h00 - 18h30"
+            },
+            {
+                "jour": "Vendredi",
+                "plageHoraire": "9h00 - 18h30"
+            }
+          ]
+        },
+        "coordonnees": {
+          "titre": "Coordonnées",
+          "telephone": "07 80 62 16 00",
+          "doctolib": "https://www.doctolib.fr/sage-femme-echographiste/pornic/camille-isar"
+        },
+        "formations": {
+          "titre": "Formations",
+          "diplomes": [
+            {
+              "annee": "2017",
+              "description": "D.I.U. Échographie gynécologique et obstétricale - Université Paris-Cité, Paris 5 - Site Cochin Port-Royal AP-HP"
+            },
+            {
+              "annee": "2016",
+              "description": "D.U. Contraception et prévention en gynécologie pour les sages-femmes - Université Paris 6 Pierre et Marie Curie - Paris"
+            },
+            {
+              "annee": "2012",
+              "description": "Diplôme d'État de sage-femme - École de sages-femmes - CHU de Poitiers"
+            }
+          ]
+        },
+        "experience": {
+          "titre": "Expérience professionnelle",
+          "parcours": [
+            {
+              "annee": "2017 - 2020",
+              "description": "Praticienne - Centre Hospitalier de Saint-Nazaire - Saint-Nazaire - Maternité"
+            },
+            {
+              "annee": "2016 - 2017",
+              "description": "Praticienne - Polyclinique de l'Atlantique - Saint-Herblain - Maternité"
+            },
+            {
+              "annee": "2012 - 2016",
+              "description": "Praticienne - Centre Hospitalier Victor Dupouy - Argenteuil - Maternité"
+            }
+          ]
+        },
+        "informationsLegales": {
+          "titre": "Informations légales",
+          "numeroRPPS": "10100349306",
+          "statut": "Sage-femme"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "slug": "clementine-barnier",
+      "nom": "Clémentine Barnier",
+      "profession": "Sage-femme",
+      "photo": "/images/clementine-barnier.webp",
+      "informations": {
+        "presentation": {
+          "titre": "Présentation",
+          "description": "La sage-femme est une spécialiste de la grossesse. Elle surveille le travail et pratique l'accouchement eutocique (l'accouchement normal). Elle dispense aussi les soins nécessaires à la mère et au nouveau-né et conseille les femmes sur l'allaitement et la contraception.",
+          "specialites": [
+            "Entretien prénatal précoce",
+            "Frottis",
+            "Implant contraceptif",
+            "Monitoring fœtal",
+            "Méthode Bonapace",
+            "PRADO (Programme d'accompagnement au retour à domicile)",
+            "Pose de stérilet",
+            "Préparation à la naissance",
+            "Préparation à la naissance en piscine",
+            "Rééducation du périnée",
+            "Suivi de grossesse",
+            "Suivi en gynécologie"
+          ]
+        },
+        "tarifsEtRemboursement": {
+          "titre": "Tarifs et remboursement",
+          "description": "",
+          "tarifs": [
+            {
+                "type": "Consultation",
+                "prix": "25€"
+            },
+            {
+                "type": "Consultation vidéo",
+                "prix": "25€"
+            }
+          ],
+          "remboursement": ""
+        },
+        "moyensDePaiement": {
+          "titre": "Moyens de paiement",
+          "moyens": ["Chèques", "Espèces", "Carte bancaires"]
+        },
+        "horaires": {
+          "titre": "Horaires",
+          "disponibilites": [
+            {
+                "jour": "Lundi",
+                "plageHoraire": "9h30 - 13h00, 14h00 - 18h00"
+            },
+            {
+                "jour": "Mardi",
+                "plageHoraire": "9h00 - 13h00, 14h00 - 19h00"
+            },
+            {
+                "jour": "Jeudi",
+                "plageHoraire": "9h30 - 13h00, 14h00 - 18h30"
+            },
+            {
+                "jour": "Vendredi",
+                "plageHoraire": "9h30 - 13h00, 14h00 - 17h00"
+            },
+                        {
+                "jour": "Samedi",
+                "plageHoraire": "9h00 - 12h00"
+            }
+          ]
+        },
+        "coordonnees": {
+          "titre": "Coordonnées",
+          "adresse": "3 chemin des Filées, 44210 Pornic",
+          "telephone": "06 87 78 45 71",
+          "email": "",
+          "doctolib": "https://www.doctolib.fr/sage-femme/pornic/clementine-barnier-edit"
+        },
+        "formations": {
+          "titre": "Formations",
+          "diplomes": [
+            {
+              "annee": "2023",
+              "description": "DU CONTRACEPTION ET PREVENTION EN SANTE DES FEMMES - EN LIGNE"
+            },
+            {
+              "annee": "2011",
+              "description": "Diplôme d'État de sage-femme - Université Paris 6 - Saint-Antoine"
+            }
+          ]
+        },
+        "experience": {
+          "titre": "Expérience professionnelle",
+          "parcours": [
+            {
+              "annee": "2011 - 2018",
+              "description": "Praticien - Centre Hospitalier Intercommunal André Grégoire - Montreuil - Maternité"
+            }
+          ]
+        },
+        "informationsLegales": {
+          "titre": "Informations légales",
+          "numeroRPPS": "10100240968",
+          "statut": "Sage-femme"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "slug": "emeline-martinache",
+      "nom": "Emeline Martinache",
+      "profession": "Sage-femme",
+      "photo": "/images/user.webp",
+      "informations": {
+        "presentation": {
+          "titre": "Présentation",
+          "description": "La sage-femme est une spécialiste de la grossesse. Elle surveille le travail et pratique l'accouchement eutocique (l'accouchement normal). Elle dispense aussi les soins nécessaires à la mère et au nouveau-né et conseille les femmes sur l'allaitement et la contraception.",
+          "specialites": [
+            "Entretien prénatal précoce",
+            "Monitoring fœtal",
+            "PRADO (Programme d'accompagnement au retour à domicile)",
+            "Préparation à la naissance",
+            "Rééducation du périnée",
+            "Suivi de grossesse",
+            "Suivi en gynécologie"
+          ]
+        },
+        "tarifsEtRemboursement": {
+          "titre": "Tarifs et remboursement",
+          "description": "",
+          "tarifs": [
+            {
+                "type": "Première consultation de gynécologie",
+                "prix": "25€"
+            },
+            {
+                "type": "Consultation de suivi de gynécologie",
+                "prix": "25€"
+            },
+            {
+                "type": "Suivi annuel de gynécologie",
+                "prix": "25€"
+            },
+            {
+                "type": "Première consultation de grossesse",
+                "prix": "25€"
+            },
+            {
+                "type": "Consultation de suivi de grossesse",
+                "prix": "25€"
+            },
+            {
+                "type": "Préparation à l'accouchement",
+                "prix": "32,48€"
+            },
+            {
+                "type": "Séance de suivi de rééducation périnéale",
+                "prix": "21€"
+            },
+            {
+                "type": "Pesée bébé",
+                "prix": "25€"
+            },
+            {
+                "type": "Consultation de contraception/prévention pour jeunes filles (15-18 ans)",
+                "prix": "46€"
+            },
+            {
+                "type": "Consultation pour déclaration de grossesse",
+                "prix": "25€"
+            },
+            {
+                "type": "Rééducation périnéale",
+                "prix": "21€"
+            },
+            {
+                "type": "Consultation préconceptionnelle",
+                "prix": "35,28€"
+            },
+            {
+                "type": "Préparation à l'accouchement en groupe",
+                "prix": "32,48€"
+            },
+            {
+                "type": "Monitoring",
+                "prix": "43,68€"
+            },
+            {
+                "type": "Consultation postnatale",
+                "prix": "25€"
+            }
+          ],
+          "remboursement": ""
+        },
+        "moyensDePaiement": {
+          "titre": "Moyens de paiement",
+          "moyens": ["Chèques", "Espèces", "Carte bancaires"]
+        },
+        "horaires": {
+          "titre": "Horaires",
+          "disponibilites": [
+            {
+                "jour": "Lundi",
+                "plageHoraire": "9h00 - 13h00, 14h00 - 19h00"
+            },
+            {
+                "jour": "Mardi",
+                "plageHoraire": "9h30 - 13h00"
+            },
+            {
+                "jour": "Jeudi",
+                "plageHoraire": "9h30 - 13h00, 13h30 - 19h00"
+            },
+            {
+                "jour": "Vendredi",
+                "plageHoraire": "9h30 - 13h00, 14h00 - 20h00"
+            }
+          ]
+        },
+        "coordonnees": {
+          "titre": "Coordonnées",
+          "adresse": "3 chemin des Filées, 44210 Pornic",
+          "telephone": "06 40 92 04 00",
+          "doctolib": "https://www.doctolib.fr/sage-femme/pornic/emeline-martinache"
+        },
+        "formations": {
+          "titre": "Formations",
+          "diplomes": [
+            {
+              "annee": "2022",
+              "description": "DIU echographies obstétricales et gynecologiques - Université de Nantes"
+            },
+            {
+              "annee": "2006",
+              "description": "Diplôme de sage-femme - Haute école de la province de Namur"
+            }
+          ]
+        },
+        "experience": {
+          "titre": "Expérience professionnelle",
+          "parcours": []
+        },
+        "informationsLegales": {
+          "titre": "Informations légales",
+          "numeroRPPS": "10005036693",
+          "statut": "Sage-femme"
+        }
+      }
+    }
+  ]
+}
