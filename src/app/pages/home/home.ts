@@ -3,9 +3,10 @@ import { Header } from '../../components/header/header';
 import { Footer } from '../../components/footer/footer';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { EquipeService } from '../../services/equipe.service';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [Header, Footer],
+  imports: [Header, Footer, RouterLink],
   selector: 'app-home',
   styleUrl: './home.scss',
   templateUrl: './home.html',

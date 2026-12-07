@@ -5,7 +5,7 @@
       "slug": "camille-isar",
       "nom": "Camille Isar",
       "profession": "Sage-femme échographiste",
-      "photo": "/images/camille-isar.webp",
+      "photo": "images/camille-isar.webp",
       "informations": {
         "presentation": {
           "titre": "Présentation",
@@ -133,7 +133,7 @@
       "slug": "clementine-barnier",
       "nom": "Clémentine Barnier",
       "profession": "Sage-femme",
-      "photo": "/images/clementine-barnier.webp",
+      "photo": "images/clementine-barnier.webp",
       "informations": {
         "presentation": {
           "titre": "Présentation",
@@ -238,7 +238,7 @@
       "slug": "emeline-martinache",
       "nom": "Emeline Martinache",
       "profession": "Sage-femme",
-      "photo": "/images/user.webp",
+      "photo": "images/user.webp",
       "informations": {
         "presentation": {
           "titre": "Présentation",
