@@ -17,10 +17,10 @@
                 et tout au long de votre vie de femme.
             </p>
             <div class="hero-actions">
-                <a href="#team" class="primary-button">
+                <a routerLink="/" fragment="team" class="primary-button">
                     Découvrir notre équipe
                 </a>
-                <a href="#activities" class="secondary-button">
+                <a routerLink="/" fragment="activities" class="secondary-button">
                     Nos activités
                 </a>
             </div>
@@ -84,22 +84,6 @@
     </p>
 
     <div class="team-members">
-
-        <!-- @for (personne of equipe(); track personne.id) {
-            <article class="team-member">
-
-                <img [src]="personne.photo" [alt]="'Portrait de ' + personne.nom">
-
-                <h3>{{ personne.nom }}</h3>
-
-                <p>{{ personne.profession }}</p>
-
-                <a href="['/equipe', personne.slug]">
-                    Découvrir le profil
-                </a>
-
-            </article>
-        } -->
 
         <div class="team-member">
             <img src="images/camille-isar.webp" alt="Camille Isar">
