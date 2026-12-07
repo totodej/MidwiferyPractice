@@ -36,6 +36,9 @@ jobs:
       - name: Build Angular
         run: npm run build -- --base-href /MidwiferyPractice/
 
+      - name: Configure GitHub Pages fallback
+        run: cp dist/MidwiferyPractice/browser/index.html dist/MidwiferyPractice/browser/404.html
+
       - name: Upload build
         uses: actions/upload-pages-artifact@v3
         with:
