@@ -13,7 +13,7 @@ export class EquipeService {
 
     getEquipe(): Observable<Equipe[]> {
         return this.http
-            .get<EquipeResponse>('/assets/data/equipe.json')
+            .get<EquipeResponse>('assets/data/equipe.json')
             .pipe(
                 map(response => response.equipe)
             );
