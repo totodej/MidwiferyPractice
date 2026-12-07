@@ -12,22 +12,29 @@ import { EquipeService } from '../../services/equipe.service';
   templateUrl: './profile.html',
 })
 export class Profile {
-  private route = inject(ActivatedRoute);
-  private equipeService = inject(EquipeService);
+    private route = inject(ActivatedRoute);
+    private equipeService = inject(EquipeService);
 
-  profil = toSignal(
-      this.route.paramMap.pipe(
-          switchMap(params => {
-              const slug = params.get('slug');
+    profil = toSignal(
+        this.route.paramMap.pipe(
+            switchMap(params => {
+                const slug = params.get('slug');
 
-              if (!slug) {
-                  return of(undefined);
-              }
+                if (!slug) {
+                    return of(undefined);
+                }
 
-              return this.equipeService.getPersonne(slug);
-          }),
-          catchError(() => of(undefined))
-      ),
-      { initialValue: undefined }
-  );
+                return this.equipeService.getPersonne(slug);
+            }),
+            catchError(() => of(undefined))
+        ),
+        { initialValue: undefined }
+    );
+
+    getPhotoUrl(photo: string): string {
+        return new URL(
+            photo.replace(/^\/+/, ''),
+            document.baseURI
+        ).href;
+    }
 }
