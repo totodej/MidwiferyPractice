@@ -334,7 +334,13 @@
 
     </main>
 
-} @else {
+} @else if (chargement()) {
+
+    <div class="profile-loading">
+        <p>Chargement du profil...</p>
+    </div>
+
+}@else {
 
     <div class="profile-not-found">
         <h1>Profil introuvable</h1>

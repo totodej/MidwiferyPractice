@@ -1,7 +1,7 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { catchError, map, of, switchMap } from 'rxjs';
+import { catchError, map, of, switchMap, tap } from 'rxjs';
 
 import { EquipeService } from '../../services/equipe.service';
 
@@ -15,8 +15,12 @@ export class Profile {
     private route = inject(ActivatedRoute);
     private equipeService = inject(EquipeService);
 
+    chargement = signal(true);
+
     profil = toSignal(
         this.route.paramMap.pipe(
+            tap(() => this.chargement.set(true)),
+
             switchMap(params => {
                 const slug = params.get('slug');
 
@@ -26,7 +30,13 @@ export class Profile {
 
                 return this.equipeService.getPersonne(slug);
             }),
-            catchError(() => of(undefined))
+
+            tap(() => this.chargement.set(false)),
+
+            catchError(() => {
+                this.chargement.set(false);
+                return of(undefined);
+            })
         ),
         { initialValue: undefined }
     );
